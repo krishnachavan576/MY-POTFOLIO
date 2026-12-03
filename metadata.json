@@ -1,0 +1,6 @@
+{
+  "name": "Arjun Rao — 3D Portfolio",
+  "description": "Interactive 3D portfolio built with React, Three.js, custom GLSL shaders, and scroll-triggered choreography, optimized for Netlify deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
